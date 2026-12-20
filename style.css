@@ -1,24 +1,24 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    SHAYNA KULSUM - SOFTWARE ENGINEER & PRACTICAL PROBLEM SOLVER
    Modern, High-End Engineering Portfolio Stylesheet
    ========================================================================== */
 
 :root {
-  --bg-app: #F8FAFC;
-  --bg-card: #FFFFFF;
-  --bg-subtle: #F1F5F9;
-  --bg-dark: #0F172A;
+  --bg-app: #090D16;
+  --bg-card: #111827;
+  --bg-subtle: #1E293B;
+  --bg-dark: #030712;
 
-  --text-main: #0F172A;
-  --text-muted: #475569;
-  --text-light: #94A3B8;
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-light: #64748B;
 
-  --border-light: #E2E8F0;
-  --border-focus: #2563EB;
+  --border-light: rgba(148, 163, 184, 0.16);
+  --border-focus: #3B82F6;
 
-  --primary: #2563EB;
-  --primary-hover: #1D4ED8;
-  --primary-light: #EFF6FF;
+  --primary: #3B82F6;
+  --primary-hover: #2563EB;
+  --primary-light: rgba(37, 99, 235, 0.14);
 
   --accent-cyan: #06B6D4;
   --accent-emerald: #10B981;
@@ -29,14 +29,14 @@
   --font-mono: 'JetBrains Mono', monospace;
   --font-display: 'Syne', system-ui, -apple-system, sans-serif;
 
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
   --radius-pill: 9999px;
 
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
-  --shadow-card: 0 10px 25px -4px rgba(15, 23, 42, 0.06);
-  --shadow-hover: 0 20px 35px -6px rgba(15, 23, 42, 0.12);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+  --shadow-hover: 0 16px 36px -10px rgba(37, 99, 235, 0.22);
 
   --transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -116,7 +116,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(248, 250, 252, 0.88);
+  background: rgba(9, 13, 22, 0.88);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-light);
   padding: 16px 0;
@@ -221,7 +221,7 @@ a {
 }
 
 .badge-student {
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid var(--border-light);
   color: var(--text-main);
   box-shadow: var(--shadow-sm);
@@ -278,7 +278,7 @@ a {
 }
 
 .btn-copy-email {
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid var(--border-light);
   color: var(--text-main);
   padding: 11px 20px;
@@ -435,7 +435,7 @@ a {
 
 .prob-row p {
   font-size: 0.9rem;
-  color: #334155;
+  color: #CBD5E1;
   line-height: 1.55;
   margin-top: 3px;
 }
@@ -474,7 +474,7 @@ a {
 .tech-pills-row span {
   font-size: 0.78rem;
   font-weight: 700;
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid var(--border-light);
   padding: 4px 10px;
   border-radius: var(--radius-pill);
@@ -627,7 +627,7 @@ a {
 }
 
 .mini-item {
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid #CCFBF1;
   border-radius: 8px;
   padding: 12px;
@@ -852,7 +852,7 @@ a {
 }
 
 .f-group input:focus, .f-group textarea:focus {
-  background: #FFFFFF;
+  background: var(--bg-card);
   border-color: var(--primary);
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
@@ -934,3 +934,4 @@ a {
     padding: 32px 24px;
   }
 }
+
