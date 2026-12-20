@@ -1,0 +1,552 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shayna's Portfolio</title>
+  <meta name="description" content="Shayna's Portfolio â€” 1st Year B.Tech CSE student at MANUU Hyderabad building practical apps for real daily problems.">
+  
+  <!-- Modern Clean Engineering Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-signature">
+        <span class="first-name">Shayna</span>
+        <span class="last-name">Kulsum</span>
+        <span class="status-indicator" title="Open to technical collaborations & projects"></span>
+      </a>
+
+      <nav class="desktop-nav">
+        <ul class="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Problem-Solving Projects</a></li>
+          <li><a href="#skills">Tech Stack</a></li>
+          <li><a href="#journey">Campus Journey</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <a href="#contact" class="btn-primary-small">Let's Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-layout">
+        
+        <div class="hero-tag-row">
+          <span class="badge-student">1st Year B.Tech CSE @ MANUU Hyderabad (2026 â€“ 2030)</span>
+          <span class="badge-focus">Building Practical Web Solutions</span>
+        </div>
+
+        <h1 class="hero-main-title">
+          Writing software to solve <span class="gradient-text">healthcare costs & real-world human</span> friction.
+        </h1>
+
+        <p class="hero-lead">
+          I'm Shayna Kulsum, a first-year Computer Science undergrad @ MANUU Hyderabad. Rather than building generic to-do apps or theoretical homework exercises, I focus on building software that tackles universal, everyday problemsâ€”from helping families save thousands on prescription medicines with <strong>CareCost</strong> to calculating attendance margins with <strong>BunkSafe</strong>.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn-primary">
+            <span>Explore My Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/shaynakulsum1" target="_blank" rel="noopener" class="btn-secondary linkedin-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25c-.97 0-1.75.79-1.75 1.76s.78 1.76 1.75 1.76 1.75-.79 1.75-1.76-.78-1.76-1.75-1.76Z"/></svg>
+            <span>Connect on LinkedIn</span>
+          </a>
+
+          <button class="btn-copy-email" id="copyEmailBtn" data-email="shaynakulsum1004@gmail.com">
+            <span>Copy Email</span>
+            <span class="copy-icon">ðŸ“‹</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About / Problem Solving Philosophy -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        
+        <div class="section-heading-row">
+          <div>
+            <span class="eyebrow-tag">Engineering Approach</span>
+            <h2 class="section-title-clean">Software With A Purpose</h2>
+          </div>
+          <p class="section-intro-text">
+            My development philosophy centers on utility, clarity, and building tools that people actually use.
+          </p>
+        </div>
+
+        <div class="philosophy-grid">
+          
+          <div class="phil-card">
+            <div class="card-num">01</div>
+            <h3>Identifying Real Friction</h3>
+            <p>
+              I look for daily annoyances that students and people faceâ€”awkward math, lost items, repetitive tasksâ€”and convert them into straightforward digital workflows.
+            </p>
+          </div>
+
+          <div class="phil-card">
+            <div class="card-num">02</div>
+            <h3>Friction-Free Utility</h3>
+            <p>
+              No mandatory 5-minute account sign-ups, no invasive ads, and no complicated menus. Useful software should work immediately in the browser.
+            </p>
+          </div>
+
+          <div class="phil-card">
+            <div class="card-num">03</div>
+            <h3>Local & Privacy First</h3>
+            <p>
+              Leveraging client-side algorithms and HTML5 LocalStorage so personal records (like attendance and listings) stay private and persistent on the user's device.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Featured Projects (Solving Daily Problems) -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        
+        <div class="section-heading-row">
+          <div>
+            <span class="eyebrow-tag">Practical Solutions</span>
+            <h2 class="section-title-clean">Daily Basis Problem-Solving Projects</h2>
+          </div>
+          <p class="section-intro-text">
+            Full working applications built to solve genuine university and everyday challenges. Click "Launch Live App" to test them in real time.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- Flagship Project: CareCost -->
+          <article class="project-showcase-card flagship-card">
+            <div class="project-content-col">
+              <div class="project-badge-row">
+                <span class="p-badge badge-flagship">ðŸ‘‘ Flagship Project</span>
+                <span class="p-badge badge-health">Healthcare Transparency</span>
+                <span class="p-badge badge-calc">Savings Algorithm</span>
+              </div>
+
+              <h3 class="project-name">CareCost â€” Generic Medicine & Price Alternative Finder</h3>
+              <p class="project-tagline">
+                Uncovers identical active chemical salts to save families 70% to 85% on expensive branded prescription markups.
+              </p>
+
+              <div class="problem-solution-box">
+                <div class="prob-row">
+                  <span class="label-prob">The Universal Problem:</span>
+                  <p>
+                    Millions of families overpay thousands of rupees every month on chronic prescription drugs (Blood Pressure, Diabetes, Acidity, Antibiotics) due to pharmaceutical branding markups, unaware that government-approved generic equivalents contain the <strong>exact same active chemical molecule</strong> at 80% lower cost.
+                  </p>
+                </div>
+                <div class="prob-row">
+                  <span class="label-sol">The Engineering Solution:</span>
+                  <p>
+                    Architected an accessible client-side medicine search engine with active chemical salt indexing, real-time price comparisons (Branded vs. Generic Jan Aushadhi), and an interactive <strong>Monthly Family Rx Basket</strong> that calculates monthly and annual household savings.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-pills-row">
+                <span>JavaScript (ES6+)</span>
+                <span>Search & Filter Indexing</span>
+                <span>Prescription Basket Logic</span>
+                <span>LocalStorage Cache</span>
+                <span>Responsive Healthcare UI</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="carecost-app/index.html" target="_blank" class="btn-primary">
+                  <span>Launch Live App ðŸš€</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-preview-col preview-carecost">
+              <div class="preview-mini-med-card">
+                <div class="mini-med-head">
+                  <span class="med-b">Augmentin 625 Duo</span>
+                  <span class="save-tag">75% Off</span>
+                </div>
+                <span class="salt-preview">Amoxicillin + Clavulanic Acid</span>
+                <div class="price-row-preview">
+                  <span class="old-p">â‚¹215 (Brand)</span>
+                  <span class="new-p">â‚¹54 (Generic)</span>
+                </div>
+                <div class="savings-callout-pill">Save â‚¹161 per pack! ðŸ’Š</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: BunkSafe -->
+          <article class="project-showcase-card">
+            <div class="project-content-col">
+              <div class="project-badge-row">
+                <span class="p-badge badge-math">Mathematical Logic</span>
+                <span class="p-badge badge-utility">Campus Utility</span>
+              </div>
+
+              <h3 class="project-name">BunkSafe â€” 75% Attendance & Margin Calculator</h3>
+              <p class="project-tagline">
+                Calculates your exact safe-absence buffer and consecutive recovery streaks to prevent exam debarment.
+              </p>
+
+              <div class="problem-solution-box">
+                <div class="prob-row">
+                  <span class="label-prob">The Daily Problem:</span>
+                  <p>
+                    University mandates a strict 75% attendance threshold. Students constantly stress over mental math: <em>"Can I skip tomorrow's 9 AM lecture without dropping below 75%? How many classes must I attend in a row to recover?"</em>
+                  </p>
+                </div>
+                <div class="prob-row">
+                  <span class="label-sol">The Engineering Solution:</span>
+                  <p>
+                    Engineered an interactive math engine that calculates exact safe bunks left (<code>floor((attended - 0.75 * total) / 0.75)</code>) or required recovery classes (<code>ceil((0.75 * total - attended) / (1 - 0.75))</code>), with live subject tracking and local storage.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-pills-row">
+                <span>JavaScript (ES6+)</span>
+                <span>Conditional Math Logic</span>
+                <span>HTML5 LocalStorage</span>
+                <span>DOM Manipulation</span>
+                <span>Responsive CSS</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="bunk-safe/index.html" target="_blank" class="btn-primary">
+                  <span>Launch Live App ðŸš€</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-preview-col preview-bunksafe">
+              <div class="preview-mini-board">
+                <div class="mini-metric">
+                  <span class="pct">87.5%</span>
+                  <span class="lbl">Problem Solving & C</span>
+                  <div class="mini-bar"><div class="fill green" style="width: 87.5%"></div></div>
+                  <span class="stat-note">Safe Margin: 4 more classes can be missed</span>
+                </div>
+                <div class="mini-metric">
+                  <span class="pct red">69.2%</span>
+                  <span class="lbl">Engineering Math-I</span>
+                  <div class="mini-bar"><div class="fill red" style="width: 69.2%"></div></div>
+                  <span class="stat-note red">Alert: Attend next 6 classes straight</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CampusClaim -->
+          <article class="project-showcase-card">
+            <div class="project-content-col">
+              <div class="project-badge-row">
+                <span class="p-badge badge-community">Campus Community</span>
+                <span class="p-badge badge-crud">State & Search Filtering</span>
+              </div>
+
+              <h3 class="project-name">CampusClaim â€” University Lost & Found Digital Board</h3>
+              <p class="project-tagline">
+                A searchable digital bulletin board for MANUU Hyderabad, replacing chaotic WhatsApp groups with real-time tracking.
+              </p>
+
+              <div class="problem-solution-box">
+                <div class="prob-row">
+                  <span class="label-prob">The Daily Problem:</span>
+                  <p>
+                    Students lose student ID cards, scientific calculators, drafters, and dorm keys every day. Messages posted to chaotic WhatsApp groups get buried within minutes, and lost belongings rarely find their owners.
+                  </p>
+                </div>
+                <div class="prob-row">
+                  <span class="label-sol">The Engineering Solution:</span>
+                  <p>
+                    Built a categorized, searchable digital board for campus. Supports real-time keyword search by location (e.g., <em>"CSE Lab 2"</em>, <em>"Central Library"</em>), filter by category, item reporting modal, and direct contact buttons.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-pills-row">
+                <span>Dynamic Array Filtering</span>
+                <span>Real-Time Search</span>
+                <span>State Management</span>
+                <span>Modal UI Engine</span>
+                <span>LocalStorage CRUD</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="campus-claim/index.html" target="_blank" class="btn-primary">
+                  <span>Launch Live App ðŸš€</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-preview-col preview-campusclaim">
+              <div class="preview-mini-board">
+                <div class="mini-item">
+                  <div class="item-head"><span class="badge-g">Found ðŸŸ¢</span><small>Today</small></div>
+                  <strong>MANUU Student ID Card (B.Tech CSE)</strong>
+                  <p>ðŸ“ Central Library, Table 14</p>
+                </div>
+                <div class="mini-item">
+                  <div class="item-head"><span class="badge-r">Lost ðŸ”´</span><small>Yesterday</small></div>
+                  <strong>Casio fx-991ES Plus Scientific Calculator</strong>
+                  <p>ðŸ“ CSE Dept Lab 3</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: CodeCards -->
+          <article class="project-showcase-card">
+            <div class="project-content-col">
+              <div class="project-badge-row">
+                <span class="p-badge badge-tool">Developer Utility</span>
+                <span class="p-badge badge-canvas">Client-Side Canvas Export</span>
+              </div>
+
+              <h3 class="project-name">CodeCards â€” Developer Visual Snippet Exporter</h3>
+              <p class="project-tagline">
+                Turn plain code snippets into high-resolution, scroll-stopping visuals for technical documentation and developer feeds.
+              </p>
+
+              <div class="problem-solution-box">
+                <div class="prob-row">
+                  <span class="label-prob">The Daily Problem:</span>
+                  <p>
+                    Developers and students sharing code on LinkedIn or project writeups often post unreadable, messy screenshots or plain text that receives zero engagement.
+                  </p>
+                </div>
+                <div class="prob-row">
+                  <span class="label-sol">The Engineering Solution:</span>
+                  <p>
+                    Created an in-browser studio with live syntax highlighting, macOS window controls, customizable gradients, and 2x retina PNG rendering using client-side canvas technology.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-pills-row">
+                <span>HTML5 Canvas Engine</span>
+                <span>Live ContentEditable Sync</span>
+                <span>Dynamic Line Counter</span>
+                <span>Clipboard API</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="codecards-app/index.html" target="_blank" class="btn-primary">
+                  <span>Launch Live App ðŸš€</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-preview-col preview-codecards">
+              <div class="preview-mini-window">
+                <div class="mini-mac-dots"><span></span><span></span><span></span></div>
+                <code>def solve_problem(issue):<br>&nbsp;&nbsp;return clean_software</code>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Skills & Foundations -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        
+        <div class="section-heading-row">
+          <div>
+            <span class="eyebrow-tag">Toolkit</span>
+            <h2 class="section-title-clean">Technical Foundation</h2>
+          </div>
+          <p class="section-intro-text">
+            Technologies and concepts I utilize to build practical client-side software.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <div class="skill-category">
+            <h3>Frontend & Web Engineering</h3>
+            <ul class="skills-list">
+              <li><strong>JavaScript (ES6+):</strong> Arrays, DOM manipulation, asynchronous events, LocalStorage.</li>
+              <li><strong>HTML5 Semantic Architecture:</strong> Clean, accessible structural markup.</li>
+              <li><strong>CSS3 & Layout Systems:</strong> Flexbox, CSS Grid, responsive design, modern variables.</li>
+              <li><strong>Client-Side State:</strong> Persistent local caching with zero server dependency.</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Computer Science Foundations (1st Year)</h3>
+            <ul class="skills-list">
+              <li><strong>C Programming:</strong> Pointers, memory layout, control structures, and algorithms.</li>
+              <li><strong>Problem Solving & Logic:</strong> Mathematical formulas and algorithmic margin tracking.</li>
+              <li><strong>Engineering Mathematics:</strong> Discrete structures, linear algebra, calculus.</li>
+              <li><strong>Data Structures (Current Focus):</strong> Stacks, queues, and search algorithms.</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Tools & Workflow</h3>
+            <ul class="skills-list">
+              <li><strong>Version Control:</strong> Git & GitHub.</li>
+              <li><strong>Development Environment:</strong> VS Code, Windows Terminal, PowerShell.</li>
+              <li><strong>Debugging:</strong> Chrome DevTools (Console, Elements, Storage inspector).</li>
+              <li><strong>Interface Architecture:</strong> Clean visual hierarchy and intuitive ergonomics.</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Campus Journey -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        
+        <div class="section-heading-row">
+          <div>
+            <span class="eyebrow-tag">Timeline</span>
+            <h2 class="section-title-clean">Academic Journey & Goals</h2>
+          </div>
+          <p class="section-intro-text">
+            My progress as a first-year Computer Science undergrad at MANUU Hyderabad.
+          </p>
+        </div>
+
+        <div class="timeline">
+          
+          <div class="timeline-card">
+            <span class="time-tag">2026 â€“ 2030 (Current)</span>
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <h4>Maulana Azad National Urdu University (MANUU), Gachibowli, Hyderabad</h4>
+            <p>
+              Navigating core 1st-year engineering fundamentals (C Programming, Engineering Physics, Mathematics) while building real-world web utilities to solve student challenges on campus.
+            </p>
+          </div>
+
+          <div class="timeline-card">
+            <span class="time-tag">Current Milestone</span>
+            <h3>Practical Problem-Solving Through Code</h3>
+            <h4>Independent Software Building</h4>
+            <p>
+              Moving beyond basic classroom exercises to write software that directly impacts student life: attendance margin calculation, digital lost & found, and developer utilities.
+            </p>
+          </div>
+
+          <div class="timeline-card">
+            <span class="time-tag">Future Focus</span>
+            <h3>Full-Stack Systems & Software Engineering</h3>
+            <h4>Long-Term Ambition</h4>
+            <p>
+              Expanding from client-side JavaScript applications into backend database architectures, REST APIs, and full-stack software products that scale.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="eyebrow-tag">Get In Touch</span>
+            <h2>Let's build something practical.</h2>
+            <p>
+              Whether you are working on a campus initiative, need a software collaborator for a hackathon, or want to discuss engineering ideasâ€”my inbox is always open.
+            </p>
+
+            <div class="contact-links-list">
+              <div class="c-item">
+                <span class="c-icon">ðŸ“</span>
+                <div>
+                  <strong>Location</strong>
+                  <p>MANUU Campus, Gachibowli, Hyderabad</p>
+                </div>
+              </div>
+
+              <div class="c-item">
+                <span class="c-icon">âœ‰ï¸</span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:shaynakulsum1004@gmail.com">shaynakulsum1004@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="c-item">
+                <span class="c-icon">ðŸ”—</span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <p><a href="https://www.linkedin.com/in/shaynakulsum1" target="_blank" rel="noopener">linkedin.com/in/shaynakulsum1</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="c-form" onsubmit="handleContact(event)">
+              <div class="f-group">
+                <label for="cName">Your Name</label>
+                <input type="text" id="cName" placeholder="e.g. Ayesha Khan" required>
+              </div>
+
+              <div class="f-group">
+                <label for="cEmail">Your Email</label>
+                <input type="email" id="cEmail" placeholder="e.g. ayesha@example.com" required>
+              </div>
+
+              <div class="f-group">
+                <label for="cMsg">Message</label>
+                <textarea id="cMsg" rows="4" placeholder="Describe your project, collaboration idea, or question..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary full-width">Send Message &rarr;</button>
+              <div id="cFeedback" class="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Shayna Kulsum. Built with clean code & practical problem-solving logic.</p>
+      <p class="footer-sub">1st Year B.Tech CSE â€¢ MANUU Hyderabad (Class of '30)</p>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div id="portfolioToast" class="portfolio-toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
